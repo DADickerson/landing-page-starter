@@ -1,0 +1,549 @@
+{
+    "front": "index",
+    "options": {
+        "header": {
+            "link_url": "#",
+            "text": "Brand Name<span>Landing Page</span>",
+            "items": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Link One",
+                            "url": "#"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Link Two",
+                            "url": "#"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Link Three",
+                            "url": "#"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Link Four",
+                            "url": "#"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Link Five",
+                            "url": "#"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Link Six",
+                            "url": "#"
+                        }
+                    }
+                }
+            ],
+            "link": {
+                "$link": {
+                    "title": "Call to Action",
+                    "url": "#contact"
+                }
+            },
+            "link_url_2": "#"
+        },
+        "footer": {
+            "link_url": "#",
+            "text": "Brand Name<span>City, ST</span>",
+            "items": [
+                {
+                    "link_url": "#",
+                    "uk_icon": "twitter"
+                },
+                {
+                    "link_url": "#",
+                    "uk_icon": "facebook"
+                }
+            ],
+            "items_2": [
+                {
+                    "link_url": "#",
+                    "uk_icon": "youtube"
+                },
+                {
+                    "link_url": "#",
+                    "uk_icon": "instagram"
+                }
+            ],
+            "items_3": [
+                {
+                    "heading": "Column One",
+                    "sub_items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Footer link",
+                                    "url": "#"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Footer link",
+                                    "url": "#"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Footer link",
+                                    "url": "#"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Footer link",
+                                    "url": "#"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Footer link",
+                                    "url": "#"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "heading": "Column Two",
+                    "sub_items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Footer link",
+                                    "url": "#"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Footer link",
+                                    "url": "#"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Footer link",
+                                    "url": "#"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Footer link",
+                                    "url": "#"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "heading": "Column Three",
+                    "sub_items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Footer link",
+                                    "url": "#"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Footer link",
+                                    "url": "#"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Footer link",
+                                    "url": "#"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ],
+            "text_2": "<p>&copy; 2026 Brand Name. All rights reserved.</p>",
+            "link_url_2": "#",
+            "text_3": "Brand Name<span>Landing Page</span>",
+            "items_4": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Link One",
+                            "url": "#"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Link Two",
+                            "url": "#"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Link Three",
+                            "url": "#"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Link Four",
+                            "url": "#"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Link Five",
+                            "url": "#"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Link Six",
+                            "url": "#"
+                        }
+                    }
+                }
+            ],
+            "items_5": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Call to Action",
+                            "url": "#contact"
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    "pages": {
+        "index": {
+            "title": "Home",
+            "slug": "home",
+            "type": "page",
+            "excerpt": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "intro",
+                    "heading": "Eyebrow &middot; Subheading",
+                    "heading_2": "HEADLINE<br /><span class=\"font-secondary uk-text-accent-dark\">Goes</span> Here",
+                    "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>",
+                    "buttons": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Primary Button",
+                                    "url": "#contact"
+                                }
+                            },
+                            "css_class": "uk-button uk-button-primary"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Secondary",
+                                    "url": "#services"
+                                }
+                            },
+                            "css_class": "uk-button uk-button-default uk-margin-small-left"
+                        }
+                    ],
+                    "image": {
+                        "$img": "images/placeholder.svg",
+                        "alt": "Placeholder image"
+                    },
+                    "text_2": "Badge title",
+                    "text_3": "Lorem ipsum dolor sit amet consectetur."
+                },
+                {
+                    "acf_fc_layout": "callout",
+                    "heading": "Callout heading",
+                    "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.</p>",
+                    "items": [
+                        {
+                            "text": "<span>Label</span> Detail one"
+                        },
+                        {
+                            "text": "<span>Label</span> Detail two"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "features",
+                    "heading": "Section heading",
+                    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante.",
+                    "cards": [
+                        {
+                            "image": {
+                                "$img": "images/placeholder.svg",
+                                "alt": "Placeholder image"
+                            },
+                            "heading": "Feature title one",
+                            "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec odio quisque volutpat.</p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/placeholder.svg",
+                                "alt": "Placeholder image"
+                            },
+                            "heading": "Feature title two",
+                            "text": "<p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>"
+                        },
+                        {
+                            "image": {
+                                "$img": "images/placeholder.svg",
+                                "alt": "Placeholder image"
+                            },
+                            "heading": "Feature title three",
+                            "text": "<p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit.</p>"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "description",
+                    "heading": "Eyebrow",
+                    "heading_2": "Split heading",
+                    "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum vestibulum. Cras venenatis euismod malesuada.</p>",
+                    "items": [
+                        {
+                            "item": "Lorem ipsum dolor sit amet consectetur"
+                        },
+                        {
+                            "item": "Adipiscing elit sed do eiusmod tempor"
+                        },
+                        {
+                            "item": "Ut enim ad minim veniam quis nostrud"
+                        },
+                        {
+                            "item": "Duis aute irure dolor in reprehenderit"
+                        }
+                    ],
+                    "image": {
+                        "$img": "images/placeholder.svg",
+                        "alt": "Placeholder image"
+                    }
+                },
+                {
+                    "acf_fc_layout": "callout_2",
+                    "heading": "Accent callout heading",
+                    "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam quis risus eget urna mollis ornare.</p>",
+                    "link": {
+                        "$link": {
+                            "title": "Button Label",
+                            "url": "#contact"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "services",
+                    "heading": "Tile grid heading",
+                    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean lacinia bibendum nulla sed consectetur.",
+                    "items": [
+                        {
+                            "link_url": "#",
+                            "image": {
+                                "$img": "images/placeholder.svg",
+                                "alt": "Placeholder image"
+                            },
+                            "text": "<span>Category</span>Tile Title One"
+                        },
+                        {
+                            "link_url": "#",
+                            "image": {
+                                "$img": "images/placeholder.svg",
+                                "alt": "Placeholder image"
+                            },
+                            "text": "<span>Category</span>Tile Title Two"
+                        },
+                        {
+                            "link_url": "#",
+                            "image": {
+                                "$img": "images/placeholder.svg",
+                                "alt": "Placeholder image"
+                            },
+                            "text": "<span>Category</span>Tile Title Three"
+                        },
+                        {
+                            "link_url": "#",
+                            "image": {
+                                "$img": "images/placeholder.svg",
+                                "alt": "Placeholder image"
+                            },
+                            "text": "<span>Category</span>Tile Title Four"
+                        },
+                        {
+                            "link_url": "#",
+                            "image": {
+                                "$img": "images/placeholder.svg",
+                                "alt": "Placeholder image"
+                            },
+                            "text": "<span>Category</span>Tile Title Five"
+                        },
+                        {
+                            "link_url": "#",
+                            "image": {
+                                "$img": "images/placeholder.svg",
+                                "alt": "Placeholder image"
+                            },
+                            "text": "<span>Category</span>Tile Title Six"
+                        },
+                        {
+                            "link_url": "#",
+                            "image": {
+                                "$img": "images/placeholder.svg",
+                                "alt": "Placeholder image"
+                            },
+                            "text": "<span>Category</span>Tile Title Seven"
+                        },
+                        {
+                            "link_url": "#",
+                            "image": {
+                                "$img": "images/placeholder.svg",
+                                "alt": "Placeholder image"
+                            },
+                            "text": "<span>Category</span>Tile Title Eight"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "gallery",
+                    "heading": "Gallery heading",
+                    "items": [
+                        {
+                            "link_url": "{{asset:images/placeholder.svg}}",
+                            "image": {
+                                "$img": "images/placeholder.svg",
+                                "alt": "Placeholder image"
+                            }
+                        },
+                        {
+                            "link_url": "{{asset:images/placeholder.svg}}",
+                            "image": {
+                                "$img": "images/placeholder.svg",
+                                "alt": "Placeholder image"
+                            }
+                        },
+                        {
+                            "link_url": "{{asset:images/placeholder.svg}}",
+                            "image": {
+                                "$img": "images/placeholder.svg",
+                                "alt": "Placeholder image"
+                            }
+                        },
+                        {
+                            "link_url": "{{asset:images/placeholder.svg}}",
+                            "image": {
+                                "$img": "images/placeholder.svg",
+                                "alt": "Placeholder image"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "promo",
+                    "heading": "Eyebrow",
+                    "heading_2": "Promo heading <span class=\"font-secondary uk-text-accent\">accent</span>",
+                    "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas faucibus mollis interdum.</p> <p><a href=\"#\" class=\"uk-button uk-button-accent\">Button Label</a></p>",
+                    "image": {
+                        "$img": "images/placeholder.svg",
+                        "alt": "Placeholder image"
+                    }
+                },
+                {
+                    "acf_fc_layout": "map",
+                    "heading": "Contact heading",
+                    "items": [
+                        {
+                            "text": "Address",
+                            "text_2": "123 Street Name, City, ST 00000"
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "text": "Phone",
+                            "link": {
+                                "$link": {
+                                    "title": "(000) 000-0000",
+                                    "url": "tel:+10000000000"
+                                }
+                            }
+                        }
+                    ],
+                    "items_3": [
+                        {
+                            "uk_icon": "clock",
+                            "text": "Hours",
+                            "text_2": "Mon–Fri 9am–5pm &middot; Sat–Sun closed"
+                        },
+                        {
+                            "uk_icon": "user",
+                            "text": "Contact Name",
+                            "text_2": "First Last"
+                        }
+                    ],
+                    "items_4": [
+                        {
+                            "link_url": "#",
+                            "uk_icon": "facebook"
+                        },
+                        {
+                            "link_url": "#",
+                            "uk_icon": "instagram"
+                        }
+                    ],
+                    "text": "<p><a href=\"#\" class=\"uk-button uk-button-primary\">Button Label</a></p>"
+                }
+            ]
+        }
+    }
+}

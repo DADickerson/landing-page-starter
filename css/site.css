@@ -1,0 +1,141 @@
+/* =========================================================
+   UF/IFAS FNP "Add Color to Life" - additions & fixes (layout.css is the original design)
+   ========================================================= */
+:root { --secondary-font: "ivystyle-tw", "Georgia", serif; --accent: #c5c73a; --accent-dark: #9fa12a; }
+html, body { overflow-x: hidden; }
+img { max-width: 100%; height: auto; }
+a:hover { text-decoration: none; }
+
+/* ---------- Header (sits over the hero) ---------- */
+.site-header { position: absolute; top: 0; left: 0; right: 0; z-index: 5; padding: 18px 0; }
+.logo-chip { display: inline-block; line-height: 0; }
+.site-header .logo { width: 260px; margin: 0; filter: drop-shadow(0 4px 14px rgba(0,0,0,.25)); }
+.site-nav { list-style: none; margin: 0; padding: 0; display: flex; justify-content: flex-end; gap: 30px; }
+.site-nav a { color: #fff; font-weight: 600; text-transform: uppercase; letter-spacing: 1.5px; font-size: .85em; text-shadow: 0 1px 6px rgba(0,0,0,.5); padding-bottom: 4px; border-bottom: 2px solid transparent; transition: border-color .2s; }
+.site-nav a:hover { color: #fff; border-bottom-color: var(--accent); }
+.menu-toggle { color: #fff; display: inline-flex; padding: 6px; background: rgba(0,0,0,.45); border-radius: 6px; }
+#mobile-menu .uk-offcanvas-bar { background: #111; width: 270px; padding-top: 60px; }
+.mobile-nav a { color: #fff !important; font-size: 1.15em; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.15); display: block; }
+@media (max-width: 639px) { .site-header .logo { width: 190px; } .site-header { padding: 12px 0; } }
+
+/* ---------- Hero ---------- */
+.hero-wrap { position: relative; min-height: 640px; display: flex; align-items: center; overflow: hidden; color: #fff; }
+.hero-photo { position: absolute; inset: 0; background: url('../images/web/hero.jpg') center / cover no-repeat; }
+.hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,.25) 0%, rgba(0,0,0,.2) 45%, rgba(0,0,0,.62) 55%, rgba(0,0,0,.62) 100%); }
+.hero-inner { position: relative; z-index: 1; width: 100%; box-sizing: border-box; padding-top: 120px; padding-bottom: 70px; }
+.hero-title { margin: 0; padding-left: 8%; font-size: 7em; line-height: .95; text-transform: uppercase; text-shadow: 0 4px 22px rgba(0,0,0,.45); }
+.hero-title span { display: block; }
+.hero-title .font-secondary { text-transform: none; color: var(--accent); font-size: 1.15em; line-height: 1; margin: 4px 0; }
+.hero-signup { max-width: 440px; margin: 0 auto; text-align: center; }
+.hero-signup-title { color: var(--accent); font-size: 2.2em; line-height: 1.15; margin: 0 0 22px; font-weight: 600; text-shadow: 0 2px 10px rgba(0,0,0,.4); }
+@media (max-width: 1199px) { .hero-title { font-size: 5.5em; } }
+@media (max-width: 959px) {
+	.hero-wrap { min-height: 0; }
+	.hero-photo { background-image: url('../images/web/hero-mobile.jpg'); }
+	.hero-shade { background: linear-gradient(180deg, rgba(0,0,0,.15) 0%, rgba(0,0,0,.35) 45%, rgba(0,0,0,.78) 100%); }
+	.hero-inner { padding-top: 160px; padding-bottom: 50px; }
+	.hero-title { padding-left: 0; font-size: 4.5em; text-align: center; }
+	.hero-signup-title { font-size: 1.7em; }
+}
+@media (max-width: 479px) { .hero-title { font-size: 3.3em; } .hero-signup-title { font-size: 1.4em; } }
+
+/* ---------- Email sign-up forms ---------- */
+.signup-row { display: flex; gap: 10px; }
+.signup-input { flex: 1; width: auto !important; margin: 0 !important; height: 48px; border-radius: 10px; border: 2px solid transparent; background: rgba(255,255,255,.95) !important; padding: 0 16px !important; font-family: var(--primary-font); font-size: 1em; color: #111; }
+.signup-input:focus { border-color: var(--accent); background: #fff; }
+.signup-btn { height: 48px; border-radius: 10px; background: var(--accent); color: #111; font-weight: 700; letter-spacing: 1px; padding: 0 22px; border: 0; cursor: pointer; transition: background .2s; }
+.signup-btn:hover { background: #fff; color: #111; }
+.signup-form:not(.signup-form-dark) .signup-input { border-color: #d7d7d7; }
+.signup-form:not(.signup-form-dark) .signup-btn:hover { background: #111; color: #fff; }
+.signup-error { color: #ffb4a2; margin: 10px 0 0; font-weight: 600; }
+.signup-form:not(.signup-form-dark) .signup-error { color: #b3261e; }
+.signup-thanks { color: var(--accent); margin: 12px 0 0; font-weight: 700; font-size: 1.1em; }
+.signup-form:not(.signup-form-dark) .signup-thanks { color: #5d5f12; }
+@media (max-width: 479px) { .signup-row { flex-direction: column; } .signup-input { flex: none; width: 100% !important; } .signup-btn { width: 100%; } }
+
+/* ---------- Intro ---------- */
+.intro { padding-top: 50px; padding-bottom: 40px; }
+.intro-title { margin: 0; color: #000; line-height: 1; }
+.intro-title .font-secondary { font-size: 1.6em; display: inline-block; margin-right: 14px; }
+.intro-sub { display: inline-block; font-size: .55em; font-weight: 500; letter-spacing: 1px; vertical-align: middle; }
+@media (max-width: 639px) { .intro-title .font-secondary, .intro-sub { display: block; margin: 0 0 8px; } .intro-sub { font-size: .6em; } }
+
+/* ---------- Section titles ---------- */
+.section-title { font-size: 2.4em; margin: 0 0 30px; position: relative; padding-bottom: 14px; }
+.section-title:after { content: ''; position: absolute; left: 0; bottom: 0; width: 70px; height: 4px; background: var(--accent); border-radius: 2px; }
+@media (max-width: 639px) { .section-title { font-size: 1.9em; } }
+.border-top.primary, .border-bottom.primary { border-color: #e6e6e6; }
+
+/* ---------- Recipe / tip cards (replaces fixed 200px image boxes that ran off phones) ---------- */
+.food-card { display: flex; flex-direction: column; height: 100%; }
+.food-card-img { display: block; border-radius: 25px; overflow: hidden; }
+.food-card-img img { display: block; width: 100%; aspect-ratio: 541 / 443; object-fit: cover; transition: transform .4s; }
+.food-card-img:hover img { transform: scale(1.04); }
+.food-card-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 14px 6px 0; }
+.food-card-title { font-weight: 600; font-size: 1.1em; color: #000; line-height: 1.3; }
+.food-card-title:hover { color: var(--accent-dark); }
+.food-card-actions { display: flex; gap: 6px; flex: none; }
+.like-btn, .view-btn { width: 38px; height: 38px; border-radius: 50%; border: 1px solid #ddd; background: #fff; color: #222; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; padding: 0; transition: background .2s, color .2s, border-color .2s; }
+.like-btn:hover, .view-btn:hover { border-color: var(--accent); color: #000; }
+.like-btn.is-liked { background: var(--accent); border-color: var(--accent); color: #000; }
+.like-btn.is-liked svg path, .like-btn.is-liked svg { fill: currentColor; }
+@media (min-width: 640px) and (max-width: 959px) {
+	.food-grid { margin-left: -15px; }
+	.food-grid > * { padding-left: 15px; }
+	.food-card-title { font-size: .95em; }
+	.like-btn, .view-btn { width: 32px; height: 32px; }
+	.food-card-img { border-radius: 16px; }
+}
+
+/* ---------- Modals ---------- */
+.recipe-modal .uk-modal-dialog, .tip-modal .uk-modal-dialog { border-radius: 20px; }
+.tip-modal .uk-modal-dialog { max-width: 640px; }
+.modal-img { display: block; width: 100%; border-radius: 16px; margin-bottom: 20px; }
+.uk-modal-title { font-weight: 700; font-size: 2em; margin-bottom: 10px; color: #000; }
+.recipe-times { display: flex; flex-wrap: wrap; gap: 8px 26px; padding: 12px 0; border-top: 1px solid #eee; border-bottom: 1px solid #eee; margin-bottom: 18px; }
+.modal-sub { font-size: 1.15em; color: #000; text-transform: uppercase; letter-spacing: 1px; margin: 22px 0 10px; }
+.ingredient-list { padding-left: 20px; margin: 0; }
+.ingredient-list li, .step-list li, .tip-list li { margin-bottom: 8px; line-height: 1.55; }
+.step-list { padding-left: 22px; margin: 0; }
+.tip-list { padding-left: 20px; }
+.nutrition-table { width: 100%; border-collapse: collapse; font-size: .88em; }
+.nutrition-table th, .nutrition-table td { padding: 5px 0; border-bottom: 1px solid #eee; text-align: left; }
+.nutrition-table th { font-weight: 500; }
+.nutrition-table td { text-align: right; font-weight: 600; }
+
+/* ---------- Savings hacks ---------- */
+.savings-img { display: block; width: 100%; border-radius: 25px; }
+.savings-list { margin: 0; }
+.savings-list > li { border-bottom: 1px solid #e3e3e3; margin: 0 !important; }
+.savings-list .uk-accordion-title { font-size: 1.1em; font-weight: 600; color: #000; padding: 14px 0; }
+.savings-list .uk-accordion-title:hover { color: var(--accent-dark); }
+.savings-list .uk-accordion-content { margin: 0 0 16px; }
+.savings-list .uk-accordion-content p { margin: 0; line-height: 1.6; }
+
+/* ---------- Bottom sign-up band (replaces negative-margin overlay) ---------- */
+.signup-band { position: relative; min-height: 520px; display: flex; align-items: center; overflow: hidden; }
+.signup-photo { position: absolute; inset: 0; background: url('../images/web/bottom-section.jpg') left center / cover no-repeat; }
+.signup-inner { position: relative; z-index: 1; width: 100%; box-sizing: border-box; display: flex; justify-content: flex-end; }
+.signup-box { width: 100%; max-width: 470px; background: rgba(255,255,255,.93); border-radius: 22px; padding: 34px 34px 30px; box-shadow: 0 20px 50px rgba(0,0,0,.15); margin: 50px 4% 50px 0; }
+.signup-title { color: #000; font-size: 1.9em; line-height: 1.2; margin: 0 0 10px; font-weight: 700; }
+.signup-text { margin: 0 0 20px; }
+@media (max-width: 959px) {
+	.signup-band { display: block; min-height: 0; }
+	.signup-photo { position: relative; height: 300px; background-position: 30% center; }
+	.signup-inner { justify-content: center; }
+	.signup-box { margin: -70px auto 40px; }
+}
+@media (max-width: 479px) { .signup-photo { height: 220px; } .signup-box { padding: 26px 20px; } .signup-title { font-size: 1.5em; } }
+
+/* ---------- Footer (was an empty black box) ---------- */
+.footer { padding-top: 60px; padding-bottom: 30px; }
+.footer-logo img { width: 230px; background: #fff; border-radius: 12px; }
+.footer-tag { color: var(--accent); text-transform: uppercase; letter-spacing: 3px; font-size: .8em; margin-top: 14px; }
+.footer h5 { color: var(--accent); letter-spacing: 1.5px; margin-bottom: 14px; }
+.footer a { color: #fff; }
+.footer a:hover { color: var(--accent); }
+.footer .uk-list > li { font-size: .92em; }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,.2); margin-top: 40px; padding-top: 18px; text-align: center; font-size: .82em; color: rgba(255,255,255,.75); }
+.footer-bottom p { margin: 0 0 4px; }
+.footer-note { color: rgba(255,255,255,.5); }
+@media (max-width: 639px) { .hero-inner { padding-top: 120px; } }

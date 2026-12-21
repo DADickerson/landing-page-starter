@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <rect width="1200" height="1200" fill="#ffffff"/>
+  <g transform="translate(600 560)" fill="none" stroke="#b5b5b5" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="-110" y="-85" width="220" height="170" rx="18"/>
+    <circle cx="-45" cy="-30" r="20"/>
+    <polyline points="-110,60 -35,-5 15,40 50,10 110,60"/>
+  </g>
+  <text x="600" y="705" text-anchor="middle" font-family="Montserrat, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="6" fill="#a0a0a0">PLACEHOLDER</text>
+</svg>

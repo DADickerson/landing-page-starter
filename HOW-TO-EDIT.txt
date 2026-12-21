@@ -1,0 +1,8 @@
+LANDING PAGE STARTER - HOW TO EDIT
+==================================
+A blank starter: copy the folder, then replace the lorem ipsum text and placeholder images.
+
+- Text: open index.html in a text editor, change the words, save, refresh the browser.
+- Images: replace files in /images (keep the same file name).
+- Colors and layout: css/layout.css and css/site.css.
+- Scripts: js/site.js.
